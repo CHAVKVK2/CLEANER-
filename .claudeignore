@@ -1,0 +1,108 @@
+# ============================================================
+# .claudeignore — Claude Code 컨텍스트 제외 목록
+# playwright 레포 구조 + tistory-wordpress 블로그 프로젝트 기준
+# ============================================================
+
+# ── Node / Python 의존성 ─────────────────────────────────
+node_modules/
+**/node_modules/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# ── 빌드 / 생성 산출물 ──────────────────────────────────
+dist/
+build/
+out/
+.next/
+.nuxt/
+*.min.js
+*.min.css
+# playwright: 자동 생성 채널·타입 파일
+packages/protocol/src/channels.d.ts
+packages/protocol/src/channels.js
+
+# ── 캐시 ────────────────────────────────────────────────
+.cache/
+.parcel-cache/
+.eslintcache
+**/.tsbuildinfo
+*.tsbuildinfo
+
+# ── 브라우저 바이너리 / 패치 (playwright 패턴) ───────────
+browser_patches/
+browsers/
+**/chromium-*/
+**/firefox-*/
+**/webkit-*/
+*.zip
+*.tar.gz
+*.tar.bz2
+*.dmg
+*.exe
+*.dll
+*.so
+*.dylib
+
+# ── 임시 파일 (playwright _tmp 패턴) ────────────────────
+_tmp_*/
+tmp/
+temp/
+*.tmp
+*.temp
+
+# ── 비주얼 / 미디어 원본 (블로그 프로젝트 패턴) ──────────
+visuals/raw/
+visuals/exports/
+*.psd
+*.ai
+*.sketch
+*.fig
+*.tiff
+*.bmp
+*.raw
+
+# ── 테스트 결과 / 커버리지 ──────────────────────────────
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+html-report/
+
+# ── 로그 ────────────────────────────────────────────────
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+
+# ── 시크릿 / 환경변수 ───────────────────────────────────
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.cert
+secrets/
+
+# ── IDE / OS ────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── 대용량 데이터셋 ──────────────────────────────────────
+data/raw/
+data/cache/
+*.csv.gz
+*.parquet
+
+# ── 문서 빌드 산출물 ────────────────────────────────────
+docs/out/
+site/
